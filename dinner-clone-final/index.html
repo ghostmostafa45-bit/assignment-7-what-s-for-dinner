@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">♨</span>
+                <span>
+                    <strong>What's For Dinner</strong>
+                    <small>Your daily meal inspiration</small>
+                </span>
+            </a>
+
+            <div class="header-actions">
+                <button class="header-icon" aria-label="Saved recipes">▮</button>
+                <button class="header-icon" aria-label="History">◴</button>
+                <button class="header-icon" aria-label="Settings">⚙</button>
+                <div class="profile">M</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-area">
+        <div class="recipe-card">
+
+            <div class="food-side">
+                <img id="recipe-image" src="images/french-onion-soup.jpg" alt="French Onion Soup">
+
+                <div class="rating">
+                    <span class="star">★</span>
+                    <strong id="rating">4.7</strong>
+                    <span id="reviews">(267 reviews)</span>
+                </div>
+
+                <div class="time-box">
+                    <div class="time-item">
+                        <span class="time-icon orange">◷</span>
+                        <small>Prep Time</small>
+                        <strong id="prep-time">15 min</strong>
+                    </div>
+                    <div class="time-item">
+                        <span class="time-icon red">♨</span>
+                        <small>Cook Time</small>
+                        <strong id="cook-time">60 min</strong>
+                    </div>
+                    <div class="time-item">
+                        <span class="time-icon blue">♟</span>
+                        <small>Servings</small>
+                        <strong id="servings">4 people</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-side">
+                <div class="recipe-top">
+                    <div class="recipe-main-info">
+                        <div class="tags">
+                            <span id="difficulty" class="tag green-tag">Intermediate</span>
+                            <span id="cuisine" class="tag blue-tag">Mediterranean</span>
+                        </div>
+                        <h1 id="recipe-title">French Onion Soup</h1>
+                        <p id="description">Rich beef broth with caramelized onions and melted cheese</p>
+                    </div>
+
+                    <div class="recipe-actions">
+                        <button class="small-action" aria-label="Save recipe">▮</button>
+                        <button class="small-action" aria-label="Share recipe">•</button>
+                    </div>
+                </div>
+
+                <div class="warning" id="warning">
+                    <span class="warning-icon">▲</span>
+                    <div>
+                        <strong>Extended Preparation Time</strong>
+                        <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                    </div>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab" data-tab="ingredients"><span>☷</span> Ingredients</button>
+                    <button class="tab" data-tab="instructions"><span>▥</span> Instructions</button>
+                    <button class="tab" data-tab="nutrition"><span>◕</span> Nutrition</button>
+                    <button class="tab active" data-tab="tips"><span>♟</span> Chef's Tips</button>
+                </div>
+
+                <div class="tab-content" id="ingredients">
+                    <div class="content-heading">
+                        <h2>Ingredients</h2>
+                        <span id="ingredient-total">6 items</span>
+                    </div>
+                    <ul class="ingredient-list" id="ingredient-list"></ul>
+                </div>
+
+                <div class="tab-content" id="instructions">
+                    <div class="content-heading">
+                        <h2>Instructions</h2>
+                        <span>Step by step</span>
+                    </div>
+                    <ol class="instruction-list" id="instruction-list"></ol>
+                </div>
+
+                <div class="tab-content" id="nutrition">
+                    <div class="content-heading">
+                        <h2>Nutrition</h2>
+                        <span>Per serving</span>
+                    </div>
+                    <div class="nutrition-list" id="nutrition-list"></div>
+                </div>
+
+                <div class="tab-content active" id="tips">
+                    <ul class="tips-list" id="tips-list"></ul>
+                </div>
+
+                <div class="bottom-action">
+                    <button class="another-button" id="another-button">↻ &nbsp;Try Another Recipe</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
